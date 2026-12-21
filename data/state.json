@@ -3855,6 +3855,20 @@
         "skipped_decided": 0,
         "obsoleted": 0
       }
+    },
+    {
+      "at": "2026-12-21T20:15:10.930Z",
+      "locations": 35,
+      "accounts": 127,
+      "outcomes": {
+        "CONFIRMED": 35
+      },
+      "queue": {
+        "new": 0,
+        "refreshed": 0,
+        "skipped_decided": 0,
+        "obsoleted": 0
+      }
     }
   ],
   "last_matched": [
